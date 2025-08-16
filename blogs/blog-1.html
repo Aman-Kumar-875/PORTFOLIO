@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Build Responsive Websites | Blog</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="shortcut icon" href="https://i.postimg.cc/9fqYVvxh/logo.png" type="image/x-icon">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <main>
+        <aside class="sidebar" data-sidebar>
+            <div class="sidebar-info">
+                <figure class="avatar-box">
+                    <img src="https://i.postimg.cc/P5bJJqM7/mypic.png" alt="Aman Kumar" width="100">
+                </figure>
+                <div class="info-content">
+                    <h1 class="name" title="Aman Kumar">Aman Kumar</h1>
+                    <p class="title">Web Developer</p>
+                </div>
+                <button class="info-more-btn" data-sidebar-btn>
+                    <span>Show Contacts</span>
+                    <ion-icon name="chevron-down"></ion-icon>
+                </button>
+            </div>
+            <div class="sidebar-info-more">
+                <div class="separator"></div>
+                <ul class="contacts-list">
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="mail-outline"></ion-icon>
+                        </div>
+                        <div class="contact-info">
+                            <p class="contact-title">Email</p>
+                            <a href="mailto:myportfolio8371@gmail.com" class="contact-link">myportfolio8371@gmail.com</a>
+                        </div>
+                    </li>
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="phone-portrait-outline"></ion-icon>
+                        </div>
+                        <div class="contact-info">
+                            <p class="contact-title">Phone</p>
+                            <a href="tel:+918750705852" class="contact-link">+91 8750705852</a>
+                        </div>
+                    </li>
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="calendar-outline"></ion-icon>
+                        </div>
+                        <div class="contact-info">
+                            <p class="contact-title">Birthday</p>
+                            <time datetime="2000-12-10">December 10, 2000</time>
+                        </div>
+                    </li>
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="location-outline"></ion-icon>
+                        </div>
+                        <div class="contact-info">
+                            <p class="contact-title">Location</p>
+                            <a href="https://maps.app.goo.gl/6J5ovyqCGLmNH1nU9" target="_blank">
+                                <address>Gurugram, 122050 Haryana, New Delhi, Delhi - India</address>
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+                <div class="separator"></div>
+                <ul class="social-list">
+                    <li class="social-item"><a href="https://github.com/Aman-Kumar-875" target="_blank" class="social-link"><ion-icon name="logo-github"></ion-icon></a></li>
+                    <li class="social-item"><a href="https://codepen.io/Aman-Kumar-875" target="_blank" class="social-link"><ion-icon name="logo-codepen"></ion-icon></a></li>
+                    <li class="social-item"><a href="https://www.linkedin.com/in/amankumar-ai" target="_blank" class="social-link"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <div class="main-content">
+            <nav class="navbar">
+                <ul class="navbar-list">
+                    <li class="navbar-item"><a href="../index.html" class="navbar-link">About</a></li>
+                    <li class="navbar-item"><a href="../index.html" class="navbar-link">Resume</a></li>
+                    <li class="navbar-item"><a href="../index.html" class="navbar-link">Portfolio</a></li>
+                    <li class="navbar-item"><a href="../index.html" class="navbar-link">Contact</a></li>
+                    <li class="navbar-item"><a href="../index.html" class="navbar-link active">Blog</a></li>
+                </ul>
+            </nav>
+
+            <article class="about active" data-page="blog-1">
+                <header>
+                    <h1 class="first-blog-title">How to Build Responsive Websites</h1>
+                </header>
+                    
+                <figure class="first-blog-img">
+                    <img src="https://i.postimg.cc/pTXnwDRJ/blog-1.png" alt="How to Build Responsive Websites" loading="lazy">
+                </figure>
+
+                <section class="first-blog-meta">
+                    <time datetime="2025-06-14">June 14, 2025</time>
+                    <span class="blog-category">Web Development</span>
+                    <span class="blog-author">by Aman Kumar</span>
+                </section>
+
+                <section class="first-blog-text">
+                    <p><strong>How to Build a Responsive Website: A Creative Guide for Modern Web Designers</strong></p> <p>In a world where smartphones, tablets, laptops, and desktops all compete for users’ attention, building a responsive website isn’t just a trend—it’s a necessity. Whether you’re a beginner or brushing up your skills, understanding how to create a site that seamlessly adapts to any screen size is a game changer. Let's dive into a stylish, practical, and creative approach to building a fully responsive website.</p> <p><strong>1. What is Responsive Web Design (RWD)?</strong></p> <p>Responsive Web Design is all about flexibility. It’s the art of designing websites that look and feel amazing on any device. Instead of designing separate versions of your site for mobile, tablet, and desktop, you create one flexible layout that adjusts automatically based on screen size, orientation, and resolution.</p> <p>Think of it like water in a container—it flows and fills the shape it’s given. That’s how your content should behave within different screen environments.</p> <p><strong>2. Start With a Mobile-First Mindset</strong></p> <p>The golden rule of modern web design? Start small. Begin with mobile layouts and work your way up to larger screens. A mobile-first approach ensures that your website loads quickly, focuses on core content, and remains functional even with limited screen real estate.</p> <p>Using simple layouts, larger tap targets, and focused content helps create a solid foundation before adding enhancements for tablets and desktops.</p> <p><strong>3. Use a Fluid Grid System</strong></p> <p>Old-school websites used fixed-width layouts—fine for desktops, but a nightmare on mobile. Enter: the fluid grid. It allows your content to scale and reposition itself based on percentages rather than fixed pixel values.</p> <p>For example, instead of saying “this div is 400px wide,” you might say “this div is 33% of the container.” Frameworks like Bootstrap and Tailwind CSS make this process even easier with prebuilt, responsive classes.</p> <p><strong>4. Master the Power of CSS Media Queries</strong></p> <p>Media queries are your best friend when it comes to responsive design. They allow you to apply CSS styles based on conditions like screen width, height, and orientation. Here's a quick example:</p> <p><code>@media (max-width: 768px) {<br> &nbsp;&nbsp;.nav-menu { display: none; }<br> }</code></p> <p>This simple rule hides the navigation menu on smaller screens, paving the way for a mobile menu (like a hamburger menu). Media queries are flexible, powerful, and essential.</p> <p><strong>5. Embrace Flexible Media</strong></p> <p>Images and videos should be just as flexible as your layout. Use this CSS snippet to make your images responsive:</p> <p><code>img {<br> &nbsp;&nbsp;max-width: 100%;<br> &nbsp;&nbsp;height: auto;<br> }</code></p> <p>This makes sure your visuals scale nicely and don’t overflow or distort. For even more control, consider using the <code>&lt;picture&gt;</code> element or <code>srcset</code> for serving different image sizes based on screen resolution.</p> <p><strong>6. Simplify Your Navigation</strong></p> <p>On small screens, complex navigation menus can clutter the screen and confuse users. Swap horizontal nav bars for vertical collapsible menus or hamburger-style toggles. Mobile users want speed and clarity—keep the number of clicks to a minimum and ensure menu items are large enough to tap easily.</p> <p><strong>7. Use Scalable Typography</strong></p> <p>Good typography is crucial for readability on every screen. Use relative units like <code>em</code>, <code>rem</code>, or percentages instead of pixels. For example, instead of:</p> <p><code>font-size: 18px;</code></p> <p>Use:</p> <p><code>font-size: 1.2rem;</code></p> <p>This approach ensures your text scales naturally with the rest of the layout, making your content more readable across all devices.</p> <p><strong>8. Test, Tweak, Repeat</strong></p> <p>No responsive website is perfect on the first try. Use browser dev tools (like Chrome DevTools) to simulate different devices. Rotate screens, shrink widths, and test every button. Better yet—test on real devices too.</p> <p>Tools like BrowserStack or Responsively App help developers preview designs across a wide range of screen sizes without needing physical devices.</p> <p><strong>9. Keep Performance in Check</strong></p> <p>Responsive doesn’t mean slow. Optimize every asset. Compress images, minimize CSS and JavaScript files, and use lazy loading for images below the fold. A fast website improves UX and boosts SEO rankings.</p> <p>Also consider using Content Delivery Networks (CDNs) to reduce latency and caching to keep things speedy on repeat visits.</p> <p><strong>10. Think Beyond Devices: Build for People</strong></p> <p>Yes, responsive design is about screen sizes—but ultimately, it’s about your users. A great responsive site feels natural, intuitive, and delightful to interact with. Pay attention to the little things: spacing, hierarchy, touch feedback, contrast, and animation.</p> <p>Make sure your site is accessible to everyone, including users who navigate with keyboards, screen readers, or voice commands. The more inclusive your site is, the more valuable it becomes.</p> <p><strong>Bonus Tip: Use Responsive Frameworks Wisely</strong></p> <p>CSS frameworks like Bootstrap, Tailwind CSS, and Foundation provide pre-built responsive classes that save time. However, don’t let them limit your creativity. Customize them to match your brand and vision—make your design feel uniquely yours.</p> <p><strong>Final Thoughts</strong></p> <p>Building a responsive website is a blend of art and science. It requires a sharp eye for design, a deep understanding of user behavior, and technical fluency in HTML, CSS, and JavaScript. But above all—it takes empathy. When you design responsively, you're telling users, “I see you, no matter what device you’re on.”</p> <p>So start small, dream big, test often, and build something that truly works—anywhere and everywhere.</p> <p><em>Now go ahead—create that stunning, responsive website. Your users (and their devices) will thank you.</em></p>
+                </section>
+            </article>
+        </div>
+    </main>
+    <script src="../main.js"></script>
+</body>
+</html>
