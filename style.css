@@ -100,7 +100,7 @@ main {
     padding: 15px;
 }
 
-    .sidebar.active { max-height: 405px; }
+.sidebar.active { max-height: 405px; }
 
 .separator {
     width: 100%;
@@ -124,16 +124,16 @@ main {
     z-index: 1;
 }
 
-    .icon-box::before {
-        content: '';
-        position: absolute;
-        inset: 1px;
-        background: var(--eerie-black1);
-        border-radius: inherit;
-        z-index: -1;
-    }
+.icon-box::before {
+    content: '';
+    position: absolute;
+    inset: 1px;
+    background: var(--eerie-black1);
+    border-radius: inherit;
+    z-index: -1;
+}
 
-    .icon-box ion-icon { --ionicon-stroke-width: 35px; }
+.icon-box ion-icon {--ionicon-stroke-width: 35px; }
 
 article { display: none; }
 
@@ -1372,6 +1372,17 @@ textarea.form-input {
     }
 
     .navbar-link { font-weight: var(--fw500); }
+
+    
+    /* Hide all pages by default */
+    [data-page] {
+        display: none;
+    }
+
+    /* Show only the active page */
+    [data-page].active {
+        display: block;
+    }
 
     .service-list {
         grid-template-columns: 1fr 1fr;
